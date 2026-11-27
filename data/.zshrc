@@ -80,7 +80,7 @@ plugins=(
     vscode
     docker
     archlinux
-    github
+    gh
     git-flow
     man
     stack

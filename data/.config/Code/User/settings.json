@@ -15,7 +15,6 @@
     "terminal.integrated.scrollback": 100000,
     "files.trimTrailingWhitespace": true,
     "editor.minimap.showSlider": "always",
-    "window.customTitleBarVisibility": "never",
     "http.proxyAuthorization": null,
     "chat.agent.maxRequests": 300,
     "chat.tools.urls.autoApprove": {
@@ -78,5 +77,8 @@
         "markdown": false,
         "scminput": false,
         "latex": false
-    }
+    },
+    "terminal.integrated.initialHint": false,
+    "workbench.activityBar.location": "bottom",
+    "js/ts.experimental.useTsgo": true
 }

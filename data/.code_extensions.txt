@@ -1,5 +1,7 @@
 anthropic.claude-code
+bradlc.vscode-tailwindcss
 eamodio.gitlens
+esbenp.prettier-vscode
 haskell.haskell
 haskell.language-haskell
 hoovercj.haskell-linter
@@ -15,9 +17,14 @@ ms-vscode.cmake-tools
 ms-vscode.cpp-devtools
 ms-vscode.makefile-tools
 ms-vscode.vscode-chat-customizations-evaluations
+openai.chatgpt
+openai.codex-audio
 opencj.cangjie
+oxc.oxc-vscode
+prisma.prisma
 quarto.quarto
 rocq-prover.vsrocq
 sumneko.lua
 tomoki1207.pdf
+typescriptteam.native-preview
 yzhang.markdown-all-in-one
